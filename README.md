@@ -33,7 +33,7 @@ Currently an intern at **Reude Tech**, working on **CompliQ**, an AI system for 
 **Tools:** Git · Jupyter · Kaggle
 
 ---
-## contants:
+## contacts:
 **linked_in:** https://www.linkedin.com/in/sanjai-m-a96471335/
 **Email:** sanjaimurugesan1508@gmail.com
 
