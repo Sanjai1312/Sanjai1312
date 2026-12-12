@@ -21,7 +21,6 @@ Currently an intern at **Reude Tech**, working on **CompliQ**, an AI system for 
 | [**EcoPulse Monitor**](https://github.com/Sanjai1312/Ecopulse_Monitor) | Live air-quality dashboard with role-based views and recommendations | Python · Streamlit |
 | [**NeuroSense**](https://github.com/Sanjai1312/Neurosense) | Chrome extension that makes Slack easier for neurodivergent users | JavaScript · Chrome APIs |
 | [**VaultSpark**](https://github.com/Sanjai1312/Vault-Spark) | DeFi app with auto-compounding vaults and dynamic fees | React · TypeScript · Firebase |
-| [**Deep Researcher**](https://github.com/Sanjai1312/Deep_researcher) | LangChain-based multi-agent research system | LangChain · Python |
 
 ---
 
