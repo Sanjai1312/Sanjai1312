@@ -33,7 +33,11 @@ Currently an intern at **Reude Tech**, working on **CompliQ**, an AI system for 
 **Tools:** Git · Jupyter · Kaggle
 
 ---
+## contants:
+**linked_in:** https://www.linkedin.com/in/sanjai-m-a96471335/
+**Email:** sanjaimurugesan1508@gmail.com
 
+---
 ## 📊 GitHub stats
 
 ![Sanjai's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sanjai1312&show_icons=true&hide_border=true)
